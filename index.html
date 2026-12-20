@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Video Generation | الستوري بورد وشخصيات بتتكلم و Higgsfield – Ai Smart Man</title>
+<link rel="icon" href="img/logo_s.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Poppins:wght@500;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="prog"></div>
+<div id="stage">
+<!-- 1 cover -->
+<section class="slide">
+ <div class="cover">
+  <div>
+   <span class="pill l b">🎬 كورس Ai Smart Man</span>
+   <h1 class="b" style="margin-top:26px"><span class="en hl" style="font-size:110px">Video Generation</span><br><span style="font-size:68px">من الستوري بورد.. لفيلم بشخصيات بتتكلم</span></h1>
+   <p class="sub b" style="margin-top:20px">ثبات الشخصيات والصوت والمكان • منصات النماذج • Higgsfield من الألف للياء</p>
+   <div class="author b"><div class="av">🎓</div><div><small>إعداد وتقديم</small><b>د. أيمن القاضي</b><small class="en">Dr. Ayman Elkady – Ai Smart Academy</small></div></div>
+  </div>
+  <img class="logo" src="img/logo.webp" alt="Ai Smart Academy">
+ </div>
+</section>
+
+<!-- 2 map -->
+<section class="slide">
+ <div class="brandbar"><img src="img/logo_s.webp"><span>Video Generation</span><span class="sp"></span><span class="tag">خريطة المحاضرة</span></div>
+ <h2 class="b">🗺️ رحلة <span class="hl">المحاضرة</span></h2>
+ <p class="sub b">١١ محطة.. من الفكرة لحد فيلم كامل بشخصيات ثابتة وأصوات ثابتة</p>
+ <div class="grid" style="grid-template-columns:repeat(4,1fr);gap:34px 22px;margin-top:14px">
+  <div class="station b"><span class="n">1</span><div class="ic">📋</div>الستوري بورد والثبات</div>
+  <div class="station b"><span class="n">2</span><div class="ic">💍</div>شخصيات بتتكلم مع بعض</div>
+  <div class="station b"><span class="n">3</span><div class="ic">🧩</div>منصات تجمع النماذج</div>
+  <div class="station b"><span class="n">4</span><div class="ic">🌐</div>شرح <span class="en">Higgsfield</span></div>
+  <div class="station b"><span class="n">5</span><div class="ic">🚢</div>ستوري بورد: قصة القبطان</div>
+  <div class="station b"><span class="n">6</span><div class="ic">🏢</div>الريفرانس: إنت البطل</div>
+  <div class="station b"><span class="n">7</span><div class="ic">🎙️</div>صورة لفيديو: بودكاست</div>
+  <div class="station b"><span class="n">8</span><div class="ic">🎭</div><span class="en">Genjutsu</span></div>
+  <div class="station b"><span class="n">9</span><div class="ic">🚁</div>لقطة درون <span class="en">FPV</span></div>
+  <div class="station b"><span class="n">10</span><div class="ic">🏆</div>أسرار فائزي لايف <span class="en">Higgsfield</span></div>
+  <div class="station b" style="border-color:var(--lime)"><span class="n">11</span><div class="ic">📌</div>التاسك</div>
+  <div class="station b" style="border-color:var(--gold)"><span class="n">🎁</span><div class="ic">⬇️</div>السكيلز للتحميل</div>
+ </div>
+</section>
+
+<!-- 3 consistency problem -->
+<section class="slide">
+ <div class="brandbar"><img src="img/logo_s.webp"><span>Video Generation</span><span class="sp"></span><span class="tag">١ • المقدمة</span></div>
+ <h2 class="b">المشكلة الكبيرة: <span class="hl">الثبات</span> 🔒</h2>
+ <p class="sub b">اتعلمنا الإعلانات والفويس أوفر وشخصية بتكلم الكاميرا.. فاضل: <b>شخصيتين أو تلاتة بيتكلموا مع بعض</b> في مشاهد كتير</p>
+ <div class="grid" style="grid-template-columns:repeat(4,1fr);gap:26px">
+  <div class="card b"><div class="ic">🎙️</div><h3>الصوت</h3><p>نفس صوت الشخصية في كل مشهد</p></div>
+  <div class="card b"><div class="ic">🛋️</div><h3>المكان</h3><p>الكرسي ميتغيرش والصالون هو هو</p></div>
+  <div class="card b"><div class="ic">👔</div><h3>اللبس</h3><p>لون البدلة والتسريحة ثابتين</p></div>
+  <div class="card b"><div class="ic">🧑</div><h3>الملامح</h3><p>نفس الوش من أول مشهد لآخر مشهد</p></div>
+ </div>
+ <div class="note g b" style="margin-top:36px">💡 الحل في المحاضرة دي حاجتين: <b>الستوري بورد</b> عشان تشوف الفيلم قبل ما يتعمل.. و<b>الأصول (Assets)</b> عشان تثبّت كل حاجة بتتكرر</div>
+</section>
+
+<!-- 4 storyboard -->
+<section class="slide">
+ <div class="brandbar"><img src="img/logo_s.webp"><span>Video Generation</span><span class="sp"></span><span class="tag">١ • الستوري بورد</span></div>
+ <div class="row" style="gap:60px;align-items:center">
+  <div style="flex:1">
+   <h2 class="b">يعني إيه <span class="hl">Storyboard</span>؟</h2>
+   <p class="sub b">الفيلم بتاعك <b>مرسوم قبل ما يتصوّر</b>: إيه اللي بيحصل في الثانية ٥.. و١٠.. و١٥؟ وبتدّي الـ<span class="en">AI</span> صور يمشي عليها فالأخطاء تقل جداً</p>
+   <div class="timeline b">
+    <div class="tk"><span class="dot"></span><b>0s</b><span>الروبوت<br>يمسك الكنز</span></div>
+    <div class="tk"><span class="dot"></span><b>5s</b><span>يرفعه<br>لفوق</span></div>
+    <div class="tk"><span class="dot"></span><b>10s</b><span>يبدأ<br>يشربه</span></div>
+    <div class="tk"><span class="dot"></span><b>15s</b><span>لقطة<br>المنتج</span></div>
+   </div>
+   <div class="grid" style="grid-template-columns:1fr 1fr;gap:20px;margin-top:30px">
+    <div class="card good b"><h3>✅ امتى أستخدمه؟</h3><p>مشاهد فيها <b>حركة خفيفة</b> ومفيهاش أكشن كتير.. والأفضل مشاهد قصيرة</p></div>
+    <div class="card bad b"><h3>⚠️ عيب واحد</h3><p>لو كل الصور في <b>صورة واحدة</b> ممكن يقرأ الكلام غلط.. الأفضل <b>صور منفصلة</b> ترفع كل واحدة لوحدها</p></div>
+   </div>
+  </div>
+  <div class="vshot b" style="width:330px;height:575px"><img src="img/storyboard.webp"><span class="lbl">بنادول إكسترا على شكل كنز</span></div>
+ </div>
+</section>
+
+<!-- 5 storyboard method -->
+<section class="slide">
+ <div class="brandbar"><img src="img/logo_s.webp"><span>Video Generation</span><span class="sp"></span><span class="tag">١ • الطريقة</span></div>
+ <h2 class="b">٥ ثواني.. بدل <span class="hl">١٥ ثانية مرة واحدة</span></h2>
+ <p class="sub b">النماذج بقت بتعمل ١٥ ثانية في برومت واحد.. بس كل ما الحركة تزيد الأخطاء تزيد</p>
+ <div class="flow b">
+  <div class="st"><span class="ic">🖼️</span>اعمل ٥ أو ٦ صور للمشهد</div><span class="ar">←</span>
+  <div class="st"><span class="ic">🎬</span>اطلب <span class="en">Cinematic Match Cut</span> بين الصور</div><span class="ar">←</span>
+  <div class="st"><span class="ic">⏱️</span>من الثانية ١ لـ٥ بيحصل كذا.. وهكذا</div><span class="ar">←</span>
+  <div class="st hot"><span class="ic">✅</span>أخطاء أقل وتحكّم أكتر</div>
+ </div>
+ <div class="note b" style="margin-top:40px">🧸 فاكرين فيديو الكرتون «ما تكسرنيش»؟ كنا بنعمل <b>صورة ونحرّكها</b>.. <b>كل ٥ ثواني لوحدهم</b>.. ده نفس المبدأ</div>
+</section>
+
+<!-- 6 part2 idea -->
+<section class="slide">
+ <div class="brandbar"><img src="img/logo_s.webp"><span>Video Generation</span><span class="sp"></span><span class="tag">٢ • جوازة على اشتراك</span></div>
+ <div class="row" style="gap:40px;align-items:center">
+  <div style="flex:1">
+   <h2 class="b">فيلم كوميدي: <span class="hl">جوازة على اشتراك</span> 💍</h2>
+   <p class="sub b">عريس بيتقدّم.. اتفقوا على الدهب والشقة وكله تمام.. لحد ما وصلوا لـ<b>اشتراك <span class="en">Claude</span></b> مين هيدفعه؟ وفي الآخر بيحكّموا <span class="en">Claude</span> نفسه 😄</p>
+   <div class="grid" style="grid-template-columns:1fr 1fr;gap:18px">
+    <div class="card b"><span class="num">1</span><h3 style="margin-top:10px">المشهد الأول</h3><p>بعين شخصية داخلة شايلة صينية الشربات</p></div>
+    <div class="card b"><span class="num">2</span><h3 style="margin-top:10px">Close Up</h3><p>كل شخصية بتتكلم لوحدها في الكادر</p></div>
+    <div class="card b"><span class="num">3</span><h3 style="margin-top:10px">بالعامية المصرية</h3><p>حوار مصري خفيف</p></div>
+    <div class="card hot b"><span class="num">4</span><h3 style="margin-top:10px">مشهد مشهد</h3><p>وكل مشهد تراجعه قبل اللي بعده</p></div>
+   </div>
+   <div style="margin-top:22px" class="b"><a class="skill sm" href="https://drive.google.com/file/d/1GTu3tcG8ATKV1bYRpSQqlgKA5Htw68WH/view" target="_blank" rel="noopener"><span class="si">🎬</span><span><b class="en">Video Prompt Builder</b><small>سكيل بناء برومتات الفيديو: تحوّل القصة لمشاهد بأصول وبرومت صور وتحريك وصوت</small></span><span class="dl">⬇️ تحميل</span></a></div>
+  </div>
+  <div class="vshot b" style="width:300px;height:520px"><img src="img/father.webp"><span class="lbl">الحاج فؤاد</span></div>
+  <div class="vshot b" style="width:290px;height:520px"><img src="img/groom.webp"><span class="lbl">كريم العريس</span></div>
+ </div>
+</section>
+
+<!-- 7 assets -->
+<section class="slide">
+ <div class="brandbar"><img src="img/logo_s.webp"><span>Video Generation</span><span class="sp"></span><span class="tag">٢ • الأصول</span></div>
+ <h2 class="b">ابني <span class="hl">الأصول</span> الأول.. قبل أي مشهد</h2>
+ <p class="sub b">القاعدة: <b>أي حاجة هتتكرر</b> في أكتر من مشهد.. اعملها أصل وثبّتها</p>
+ <div class="grid" style="grid-template-columns:repeat(3,1fr);gap:22px">
+  <div class="card hot b"><div class="ic">🧑‍🤝‍🧑</div><h3>الشخصيات بأصواتها</h3><p>كريم • سلمى العروسة • الحاج فؤاد • أم كريم.. كل شخصية <b>صورة + صوت</b> متسيّفين مع بعض</p></div>
+  <div class="card b"><div class="ic">🎙️</div><h3>صوت لوحده</h3><p>صوت <span class="en">Claude</span> اللي طالع من الموبايل.. أصل مستقل تستدعيه بعد كده</p></div>
+  <div class="card b"><div class="ic">🛋️</div><h3>المكان</h3><p>الصالون فاضي.. والصالون والشخصيات قاعدة</p></div>
+  <div class="card b"><div class="ic">🥤</div><h3>الإكسسوارات</h3><p>صينية الشربات • علبة الجاتوه • موبايل الحاج فؤاد</p></div>
+  <div class="card b"><div class="ic">🪑</div><h3>توزيع الأماكن</h3><p>صورة فيها كل شخصية على كرسيها</p></div>
+  <div class="card b"><div class="ic">🏷️</div><h3>التاج في البرومت</h3><p>في <span class="en">Flow</span> تعمل <b>تاج</b> للشخصية فتيجي بصوتها</p></div>
+ </div>
+</section>
+
+<!-- 8 seating -->
+<section class="slide">
+ <div class="brandbar"><img src="img/logo_s.webp"><span>Video Generation</span><span class="sp"></span><span class="tag">٢ • توزيع الأماكن</span></div>
+ <div class="row" style="gap:50px;align-items:center">
+  <div style="flex:1">
+   <h2 class="b">صورة <span class="hl">توزيع الأماكن</span> 🪑</h2>
+   <p class="sub b">من غيرها النموذج ممكن يقعّد العريس مكان العروسة.. أو يحط أبو العروسة جنب العريس</p>
+   <ul class="chk b">
+    <li>اعمل صورة للصالون والشخصيات قاعدة.. كل واحد في مكانه</li>
+    <li>سمّيها «توزيع الأماكن» واعملها أصل</li>
+    <li>ارفعها مع برومت كل مشهد عشان يلتزم بيها</li>
+    <li>لو الأماكن بتتغير في مشهد.. اعمل صورة جديدة للمشهد ده</li>
+   </ul>
+  </div>
+  <div class="seat b">
+   <div class="p" style="right:44px;top:70px"><i>👴</i>الحاج فؤاد</div>
+   <div class="p on" style="right:200px;top:30px"><i>👰</i>سلمى</div>
+   <div class="p" style="left:190px;top:30px"><i>🤵</i>كريم</div>
+   <div class="p" style="left:44px;top:70px"><i>👵</i>أم كريم</div>
+   <div class="tbl">🍰</div>
+   <div class="cam">🎥 الكاميرا هنا</div>
+  </div>
+  <div class="vshot b" style="width:300px;height:450px"><img src="img/salon.webp"><span class="lbl g">المشهد الأول</span></div>
+ </div>
+</section>
+
+<!-- 9 flow agent workflow -->
+<section class="slide">
+ <div class="brandbar"><img src="img/logo_s.webp"><span>Video Generation</span><span class="sp"></span><span class="tag">٢ • الشغل في Flow</span></div>
+ <h2 class="b">خلّي <span class="hl">Claude</span> يشتغل في <span class="en">Flow</span> قدامك</h2>
+ <p class="sub b">مش لازم تكتب برومت برومت بإيدك.. الإضافة أو أي إيجنت زي <span class="en">Instinct</span> يفتح <span class="en">Flow</span> ويشتغل.. وإنت تراجع</p>
+ <div class="flow b">
+  <div class="st"><span class="ic">🆕</span>مشروع جديد في <span class="en">Flow</span></div><span class="ar">←</span>
+  <div class="st"><span class="ic">🚫</span>اقفل <b>وضع الوكيل</b> واللوحة الجانبية</div><span class="ar">←</span>
+  <div class="st"><span class="ic">🧑</span>ابني الشخصيات بأصواتهم.. <b>وقف</b></div><span class="ar">←</span>
+  <div class="st"><span class="ic">🔍</span>راجع الشخصيات بنفسك</div><span class="ar">←</span>
+  <div class="st hot"><span class="ic">🎬</span>المشهد الأول.. وبعدين اللي بعده</div>
+ </div>
+ <div class="grid" style="grid-template-columns:1fr 1fr;gap:22px;margin-top:34px">
+  <div class="card b"><h3>🖐️ عايز تشتغل يدوي؟</h3><p>«شخصية جديدة» واكتب الوصف.. اختار الصوت واسمعه بحوار تجربة.. واحفظهم مع بعض</p></div>
+  <div class="card b"><h3>🎙️ صوت لوحده؟</h3><p>علامة <b>+</b> ← إضافة صوت ← اكتب حوار للتجربة ووصف الأداء ← احفظ.. بقى أصل</p></div>
+ </div>
+</section>
+
+<!-- 10 errors -->
+<section class="slide">
+ <div class="brandbar"><img src="img/logo_s.webp"><span>Video Generation</span><span class="sp"></span><span class="tag">٢ • عين المخرج</span></div>
+ <h2 class="b">٣ غلطات.. و<span class="hl">إزاي اتصلّحت</span> 🎥</h2>
+ <p class="sub b">مفيش مشهد يتعمل قبل ما اللي قبله يخلص ويتراجع.. <b>إيه رأيك في المشهد ده؟</b></p>
+ <div class="grid" style="grid-template-columns:1fr;gap:18px">
+  <div class="err b"><span class="e">🪑</span><div><b>العريس وأبو العروسة قاعدين جنب بعض</b> والمفروض كل واحد في مكان<span class="fix">← متعتمدش المشهد.. اعمله تاني بصورة توزيع الأماكن</span></div></div>
+  <div class="err b"><span class="e">🕳️</span><div><b>العروسة بتتكلم ومكان أبوها جنبها فاضي</b><span class="fix">← خلّي المشهد Close Up على الشخصية.. ممكن تعمل زوم في المونتاج بس الأفضل من التوليد</span></div></div>
+  <div class="err b"><span class="e">🗣️</span><div><b>«أجيبلك الدهب بالضعف»</b> كأنه بيكلّم حد واقف قدامه ومفيش حد<span class="fix">← عدّل الحوار: «أنا هجيب الدهب بالضعف»</span></div></div>
+  <div class="note g b">🇪🇬 الفاتحة: طالما بدأت بالعامية كمّل بالعامية.. كتبتها بطريقة النطق المصري وشلت الألف فطلعت مظبوطة</div>
+ </div>
+</section>
+
+<!-- 11 frames vs ingredients -->
+<section class="slide">
+ <div class="brandbar"><img src="img/logo_s.webp"><span>Video Generation</span><span class="sp"></span><span class="tag">٢ • إطارات ولا مكونات؟</span></div>
+ <h2 class="b">فيديو فيه حوار = <span class="hl">المكونات</span> 🧩</h2>
+ <p class="sub b">في الكرتون كنا بنعمل صور ونحرّكها.. هنا لأ. ليه؟</p>
+ <div class="vs b">
+  <div class="card bad"><div class="ic">🖼️</div><h3>الإطارات <span class="en">Frames</span></h3><p>صورة أولى وأخيرة.. <b>مفيش استدعاء لصوت ولا لشخصية</b></p></div>
+  <div class="mid">VS</div>
+  <div class="card good"><div class="ic">🧩</div><h3>المكونات <span class="en">Ingredients</span></h3><p>بتستدعي <b>أي شخصية</b> وأي <b>صوت</b> سيّفته.. علامة <b>+</b> واختار</p></div>
+ </div>
+ <div class="note b" style="margin-top:36px">🎯 وكمان: <b>Close Up على الشخصية اللي بتتكلم</b>.. وشخصية واحدة في الكادر = أخطاء أقل بكتير</div>
+</section>
+
+<!-- 12 montage -->
+<section class="slide">
+ <div class="brandbar"><img src="img/logo_s.webp"><span>Video Generation</span><span class="sp"></span><span class="tag">٢ • المونتاج</span></div>
+ <div class="row" style="gap:50px;align-items:flex-start">
+  <div style="flex:1">
+   <h2 class="b"><span class="en hl">Claude</span> بيمنتج: الكورال والكابشن 🎬</h2>
+   <p class="sub b">٦٤ ثانية.. ١٩ مشهد اتجمعوا في فيديو واحد</p>
+   <div class="grid" style="grid-template-columns:1fr;gap:16px">
+    <div class="card b"><h3>🎵 كورال بشري بدل الموسيقى</h3><p><span class="en">Claude</span> يكتب برومت الكورال ← <span class="en">Gemini</span> ← إنشاء موسيقى ← اختار المدة والنوع.. صوت طبيعي يربط المشاهد فمتحسّش بتقطيع</p></div>
+    <div class="card b"><h3>✍️ كابشن بالكشيدة</h3><p>الكلام ساعات قدام الشخصية وساعات وراها.. والكلمة اللي وراها بتتمطّ بالكشيدة عشان تبان من الناحيتين</p></div>
+    <div class="card b"><h3>🎬 مش معاك النسخة المدفوعة؟</h3><p>المونتاج اليدوي بـ<span class="en">CapCut</span>.. هنشرحه</p></div>
+   </div>
+  </div>
+  <div style="width:680px">
+   <div class="b"><a class="skill" href="https://drive.google.com/file/d/1ASTdMF1PQajDzDL7_e0FchJ6Xv-gtdtI/view" target="_blank" rel="noopener"><span class="si">✍️</span><span><b class="en">Kashida Kinetic Reels</b><small>سكيل مونتاج الكشيدة: كابشن متحرك قدام الشخصية ووراها</small></span><span class="dl">⬇️ تحميل</span></a></div>
+   <div class="note b" style="margin-top:24px">🧾 سر نجاح الفيديو: <b>الأصول الأول</b> ← <b>مشهد مشهد</b> ← <b>ارفع كل مشهد وراجعه</b> ← المونتاج</div>
+  </div>
+ </div>
+</section>
+
+<!-- 13 platforms -->
+<section class="slide">
+ <div class="brandbar"><img src="img/logo_s.webp"><span>Video Generation</span><span class="sp"></span><span class="tag">٣ • المنصات</span></div>
+ <h2 class="b">الحياة <span class="hl">مش Flow بس</span> 🌐</h2>
+ <p class="sub b">كل ثانية بينزل نموذج جديد.. بدل ما تشترك في كل موقع لوحده: <b>منصة واحدة بتجمع كل النماذج</b></p>
+ <div class="vs b">
+  <div class="card hot"><div class="ic">🚀</div><h3 class="en">Higgsfield</h3><p>لو بتشتغل بمقابل مادي أو على براند كبير.. الجديد دايماً بينزل هنا وعروض باستمرار</p></div>
+  <div class="mid">أو</div>
+  <div class="card"><div class="ic">🇪🇬</div><h3>بيكاسو الخليج</h3><p>منصة مصرية وباقاتها معقولة.. مثلاً الباقة الأساسية فيها ٧٥٠٠ نقطة</p></div>
+ </div>
+ <div class="note g b" style="margin-top:34px">⏰ خلّيك <span class="en">Update</span>: اعمل <b>مهمة مجدولة</b> على <span class="en">Claude</span> أو <span class="en">Gemini</span> أو <span class="en">ChatGPT</span>.. كل يوم الصبح يبعتلك أي نموذج جديد نزل</div>
+</section>
+
+<!-- 14 claude compare -->
+<section class="slide">
+ <div class="brandbar"><img src="img/logo_s.webp"><span>Video Generation</span><span class="sp"></span><span class="tag">٣ • المقارنة</span></div>
+ <div class="row" style="gap:44px;align-items:center">
+  <div style="flex:1">
+   <h2 class="b">خلّي <span class="hl">Claude</span> يعملك جدول المقارنة 📊</h2>
+   <div class="prompt b">ادخل على <span class="en">Higgsfield</span> عن طريق <mark class="m4">MCP</mark> وهاتلي <mark class="m5">أحدث النماذج</mark> اللي نزلت الشهر ده.. واعملّي جدول: مين بيقبل <mark class="m1">فرست فريم ولاست فريم</mark>، مين بيقبل <mark class="m2">ريفرانس</mark> صور أو فيديو أو صوت، والمدة، و<mark class="m3">اللغات</mark>، وأنسب استخدام لكل نموذج</div>
+   <div class="note b" style="margin-top:22px">🔁 اعملها مهمة مجدولة.. أو كل فترة اطلب منه يجيبلك التحديثات</div>
+  </div>
+  <div class="vshot b" style="width:760px;height:410px"><img src="img/table.webp"><span class="lbl g">الجدول اللي عمله Claude</span></div>
+ </div>
+</section>
+
+<!-- 15 models table -->
+<section class="slide">
+ <div class="brandbar"><img src="img/logo_s.webp"><span>Video Generation</span><span class="sp"></span><span class="tag">٣ • النماذج</span></div>
+ <h2 class="b">النماذج اللي <span class="hl">جرّبناها</span> في المحاضرة</h2>
+ <table class="mtable b">
+  <tr><th>النموذج</th><th>المدة</th><th>الإطارات</th><th>الريفرانس</th><th>اللي لاحظناه</th></tr>
+  <tr><td>Seedance 2.6</td><td>٤ – ٣٠ ث</td><td class="n">ريفرانس بس في Higgsfield</td><td class="y">صور • فيديو • صوت</td><td>بينطق عربي • ١٠٨٠ + صوت • غالي</td></tr>
+  <tr><td>Kling 4.5</td><td>٣ – ٤٥ ث</td><td class="y">فرست ولاست فريم</td><td class="y">✓</td><td><span class="en">Draft</span> مجاني للتجربة • العربي مش أحسن حاجة</td></tr>
+  <tr><td>Muse</td><td>لحد ٣٠ ث</td><td class="n">لا</td><td class="y">✓ + تعديل وتمديد</td><td>رخيص (٣٠ نقطة) ومفيهوش أخطاء في الدرون</td></tr>
+  <tr><td>MAGI 2</td><td>٣٠ ث</td><td>—</td><td class="y">✓</td><td>فيديوهات حلوة وأرخص من <span class="en">Seedance</span></td></tr>
+  <tr><td>Happy One</td><td>لحد ٤٥ ث</td><td>—</td><td class="y">✓</td><td>أفضل في اللغة العربية</td></tr>
+ </table>
+ <div class="note w b" style="margin-top:18px">⚠️ النماذج بتتحدّث كل يوم.. الجدول ده من وقت تسجيل المحاضرة، اطلب من <span class="en">Claude</span> المقارنة الجديدة دايماً</div>
+</section>
+
+<!-- 16 visual feeding -->
+<section class="slide">
+ <div class="brandbar"><img src="img/logo_s.webp"><span>Video Generation</span><span class="sp"></span><span class="tag">٣ • التغذية البصرية</span></div>
+ <h2 class="b">قبل أي نموذج: <span class="hl">املا عينك</span> 👀</h2>
+ <p class="sub b">اتفرج على فيديوهات كتير معمولة بالنموذج ده.. وشوف البرومت اللي اتكتب بيه</p>
+ <div class="grid" style="grid-template-columns:repeat(4,1fr);gap:22px">
+  <a class="card hot b" style="text-decoration:none;color:inherit" href="https://higgsfield.ai" target="_blank" rel="noopener"><div class="ic">🌐</div><h3 class="en">Higgsfield</h3><p>انزل تحت في الصفحة الرئيسية: الترندات.. وكل فيديو <b>معاه البرومت</b> والنموذج اللي اتعمل بيه</p></a>
+  <a class="card b" style="text-decoration:none;color:inherit" href="https://www.meigen.ai/" target="_blank" rel="noopener"><div class="ic">🖼️</div><h3 class="en">MeiGen</h3><p>معرض صور.. وكل صورة معاها البرومت بتاعها</p></a>
+  <a class="card b" style="text-decoration:none;color:inherit" href="https://www.pinterest.com/" target="_blank" rel="noopener"><div class="ic">📌</div><h3 class="en">Pinterest</h3><p>ستايلات وصور مرجعية كتير</p></a>
+  <a class="card b" style="text-decoration:none;color:inherit" href="https://evolink.ai/seedance-2-5-prompts" target="_blank" rel="noopener"><div class="ic">🔗</div><h3 class="en">EvoLink</h3><p>أمثلة فيديوهات <span class="en">Seedance 2.5</span> ومعاها البرومت.. انسخ وعدّل</p></a>
+ </div>
+ <div class="row b" style="margin-top:34px;gap:18px;flex-wrap:wrap">
+  <a class="big-btn" href="https://higgsfield.ai" target="_blank" rel="noopener">🌐 Higgsfield</a>
+  <a class="big-btn" style="background:var(--gold)" href="https://www.meigen.ai/" target="_blank" rel="noopener">🖼️ MeiGen</a>
+  <a class="big-btn" style="background:#e60023;color:#fff" href="https://www.pinterest.com/" target="_blank" rel="noopener">📌 Pinterest</a>
+  <a class="big-btn" style="background:var(--p2);color:#fff" href="https://evolink.ai/seedance-2-5-prompts" target="_blank" rel="noopener">🔗 EvoLink</a>
+ </div>
+</section>
+
+<!-- 17 higgsfield tour -->
+<section class="slide">
+ <div class="brandbar"><img src="img/logo_s.webp"><span>Video Generation</span><span class="sp"></span><span class="tag">٤ • شرح Higgsfield</span></div>
+ <div class="row" style="gap:44px;align-items:center">
+  <div style="flex:1">
+   <h2 class="b">من غير <span class="hl">دوشة</span> 🙉</h2>
+   <p class="sub b">هتلاقي إعلانات وأقسام كتير.. فكّك منها وركّز في ٣ حاجات فوق:</p>
+   <div class="grid" style="grid-template-columns:repeat(3,1fr);gap:18px">
+    <div class="card b"><div class="ic">🖼️</div><h3 class="en">Image</h3><p>أو اعملها بـ<span class="en">Nano Banana</span> برّه</p></div>
+    <div class="card hot b"><div class="ic">🎬</div><h3 class="en">Video</h3><p>أهم حاجة</p></div>
+    <div class="card b"><div class="ic">🎙️</div><h3 class="en">Audio</h3><p>أو <span class="en">Google AI Studio</span> ووفّر الكريدت</p></div>
+   </div>
+   <div class="note g b" style="margin-top:24px">🎯 في الفيديو: <b>سيبك من الـ Features</b> وركّز في <b>Models</b> على اليمين.. وابدأ من <span class="en">Create Video</span></div>
+  </div>
+  <div class="vshot b" style="width:760px;height:330px"><img src="img/hfhome.webp"><span class="lbl">الصفحة الرئيسية</span></div>
+ </div>
+</section>
+
+<!-- 18 higgsfield create video -->
+<section class="slide">
+ <div class="brandbar"><img src="img/logo_s.webp"><span>Video Generation</span><span class="sp"></span><span class="tag">٤ • Create Video</span></div>
+ <h2 class="b">جوه <span class="hl">Create Video</span> خطوة بخطوة</h2>
+ <div class="grid" style="grid-template-columns:repeat(3,1fr);gap:22px;margin-top:10px">
+  <div class="card b"><span class="num">1</span><h3 style="margin-top:12px">اختار النموذج</h3><p>من المربع فوق.. بناءً على المقارنة. تحت كل نموذج: أعلى جودة وكام ثانية</p></div>
+  <div class="card b"><span class="num">2</span><h3 style="margin-top:12px">شوف بيدعم إيه</h3><p><b>Frames</b> = فرست ولاست فريم • <b>Reference</b> = صور وفيديو • <b>Elements</b> = شخصيات ثابتة زي كاراكترز <span class="en">Flow</span></p></div>
+  <div class="card b"><span class="num">3</span><h3 style="margin-top:12px">ارفع المراجع</h3><p>صور ولّدتها قبل كده.. أو من جهازك.. أو صوت عملته</p></div>
+  <div class="card b"><span class="num">4</span><h3 style="margin-top:12px">البرومت</h3><p>بإيدك.. أو بالـ<span class="en">AI</span>.. أو تفتح الإضافة ويكتبه</p></div>
+  <div class="card b"><span class="num">5</span><h3 style="margin-top:12px">الإعدادات</h3><p>المود • ١٦:٩ أو ٩:١٦ • الجودة لحد <span class="en">4K</span> • عدد النسخ</p></div>
+  <div class="card hot b"><span class="num">⚠️</span><h3 style="margin-top:12px">الكريدت</h3><p>كل ما تزوّد الجودة والمدة والنسخ.. الاستهلاك يزيد (بيظهر في المربع الأصفر)</p></div>
+ </div>
+ <div class="note b" style="margin-top:24px">✂️ عندك فيديو؟ <b>Edit Video</b> تعدّل حاجة جوّاه.. أو <b>Extend</b> تمدّه وتقوله يحصل إيه بعد كده</div>
+</section>
+
+<!-- 19 flow vs hf -->
+<section class="slide">
+ <div class="brandbar"><img src="img/logo_s.webp"><span>Video Generation</span><span class="sp"></span><span class="tag">٤ • Flow ولا Higgsfield؟</span></div>
+ <h2 class="b">أشتغل على <span class="hl">إيه</span>؟</h2>
+ <div class="vs b" style="margin-top:20px">
+  <div class="card"><div class="ic">🟢</div><h3 class="en">Flow</h3><ul class="chk"><li>٨٥ – ٩٠٪ من شغلك تقدر تعمله عليه</li><li>اقتصادي</li><li>الشخصيات بأصواتها والتاج في البرومت</li></ul></div>
+  <div class="mid">🤔</div>
+  <div class="card hot"><div class="ic">🚀</div><h3 class="en">Higgsfield</h3><ul class="chk"><li>شركة كبيرة جاتلك وبرقم كبير</li><li>نماذج أكتر وجودة أعلى</li><li>مسابقات و<span class="en">Happy One</span> حلو قوي</li></ul></div>
+ </div>
+ <div class="note g b" style="margin-top:30px">💡 مش لازم تشتغل بيه دلوقتي.. بس <b>افهمه</b> عشان مايبقاش فيه ١٪ ناقصك</div>
+</section>
+
+<!-- 20 captain storyboard -->
+<section class="slide">
+ <div class="brandbar"><img src="img/logo_s.webp"><span>Video Generation</span><span class="sp"></span><span class="tag">٥ • ستوري بورد على Higgsfield</span></div>
+ <div class="row" style="gap:44px;align-items:center">
+  <div class="vshot b" style="width:330px;height:500px"><img src="img/ship.webp"><span class="lbl">Establishing Shot</span></div>
+  <div style="flex:1">
+   <h2 class="b">قصة <span class="hl">القبطان</span> في ٣٠ ثانية 🚢</h2>
+   <p class="sub b">السفينة اللي القراصنة هجموا عليها.. من صور ستوري بورد لفيديو بنموذج <span class="en">MAGI 2</span></p>
+   <div class="flow b">
+    <div class="st"><span class="ic">🔎</span><span class="en">Claude</span> يبحث ويجيب القصة</div><span class="ar">←</span>
+    <div class="st"><span class="ic">🎞️</span>٣٠ ثانية متقسّمة بالمشاهد والثواني</div><span class="ar">←</span>
+    <div class="st"><span class="ic">🍌</span>صور المشاهد بـ<span class="en">Nano Banana</span></div><span class="ar">←</span>
+    <div class="st hot"><span class="ic">🏷️</span>ارفعها على <span class="en">Higgsfield</span> بتاج في البرومت</div>
+   </div>
+   <div class="timeline b" style="margin-top:20px">
+    <div class="tk"><span class="dot"></span><b>1</b><span>السفينة من بعيد</span></div>
+    <div class="tk"><span class="dot"></span><b>2</b><span>القبطان بيبص</span></div>
+    <div class="tk"><span class="dot"></span><b>3</b><span>يضغط الإنذار</span></div>
+    <div class="tk"><span class="dot"></span><b>4</b><span>البحّارة بتضرب</span></div>
+    <div class="tk"><span class="dot"></span><b>5</b><span>السفن تجري</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- 21 captain lessons -->
+<section class="slide">
+ <div class="brandbar"><img src="img/logo_s.webp"><span>Video Generation</span><span class="sp"></span><span class="tag">٥ • الدروس</span></div>
+ <h2 class="b">مشهد واحد كبير = <span class="hl">مخاطرة</span>.. قلّلها إزاي؟</h2>
+ <div class="grid" style="grid-template-columns:repeat(3,1fr);gap:24px;margin-top:20px">
+  <div class="card b"><div class="ic">🔍</div><h3>راجع الصور كويس قوي</h3><p>قبل التحريك.. الصورة الغلط بتطلع فيديو غلط</p></div>
+  <div class="card bad b"><div class="ic">🎯</div><h3>الغلطة اللي فاتت</h3><p>اتجاه ضرب النار كان بعيد عن السفن.. مش باين قوي بس موجود</p></div>
+  <div class="card good b"><div class="ic">💰</div><h3><span class="en">MAGI 2</span></h3><p>فيديوهات جميلة بتكلفة أرخص من <span class="en">Seedance</span>.. و٧٥ كريدت للمشهد</p></div>
+ </div>
+ <div class="note b" style="margin-top:30px">✍️ البرومت كتبه <span class="en">Claude</span>.. وفتحت الإضافة وخلّيته <b>يعمل تاج لكل صورة</b> في مكانها</div>
+</section>
+
+<!-- 22 reference -->
+<section class="slide">
+ <div class="brandbar"><img src="img/logo_s.webp"><span>Video Generation</span><span class="sp"></span><span class="tag">٦ • الريفرانس</span></div>
+ <div class="row" style="gap:44px;align-items:center">
+  <div style="flex:1">
+   <h2 class="b">إنت <span class="hl">البطل</span> في مشهد أكشن 🏢</h2>
+   <p class="sub b">التغذية البصرية المرة دي من فيلم حقيقي: <span class="en">Man on a Ledge</span>.. بس <b>ليه أقلّد؟ أعمل حاجة جديدة</b></p>
+   <div class="flow b">
+    <div class="st"><span class="ic">🏢</span>البطل فوق السطح</div><span class="ar">←</span>
+    <div class="st"><span class="ic">🚚</span>ينطّ على عربية رمل</div><span class="ar">←</span>
+    <div class="st hot"><span class="ic">🏃</span>يمسك الحرامي</div>
+   </div>
+   <ul class="chk b" style="margin-top:22px">
+    <li>اسأل <span class="en">Claude</span> عن المشهد واتأكد إنه فاهمه</li>
+    <li>اشرح المشهد واطلب تقسيمه بالثواني.. من غير كلام</li>
+    <li>صورتك <b>كمرجع</b> في <span class="en">MAGI 2</span>.. وزاوية التصوير إنت اللي تحددها (يبدأ بدرون شوت)</li>
+    <li>٧٥ كريدت بس وبجودة ١٠٨٠</li>
+   </ul>
+  </div>
+  <div class="vshot b" style="width:720px;height:457px"><img src="img/rooftop.webp"><span class="lbl g">النتيجة</span></div>
+ </div>
+</section>
+
+<!-- 23 podcast -->
+<section class="slide">
+ <div class="brandbar"><img src="img/logo_s.webp"><span>Video Generation</span><span class="sp"></span><span class="tag">٧ • صورة لفيديو</span></div>
+ <div class="row" style="gap:44px;align-items:center">
+  <div style="flex:1">
+   <h2 class="b">بودكاست مع <span class="hl">د. أحمد زويل</span> 🎙️</h2>
+   <p class="sub b">صورة واحدة ← فيديو ٤٥ ثانية بنموذج <span class="en">Kling 4.5</span>.. الحوار والكاميرا والإضاءة حلوين، بس <b>العربي مش أحسن حاجة</b> والجودة ضعيفة</p>
+   <h3 class="b" style="font-size:30px;margin:8px 0 14px">🛠️ الحل بـ<span class="en">Instinct</span>:</h3>
+   <div class="grid" style="grid-template-columns:1fr 1fr;gap:14px">
+    <div class="card b"><span class="num">1</span> ارفع الفيديو واطلب فويس أوفر من الثانية ١ لـ٤٥</div>
+    <div class="card b"><span class="num">2</span> الصوت يتحط في نفس مواضع الكلام</div>
+    <div class="card b"><span class="num">3</span> كل كلمة بصوت لوحدها وتتركّب في المونتاج</div>
+    <div class="card hot b"><span class="num">✓</span> رفع الجودة لـ١٠٨٠ + ظبط الشفايف + كابشن</div>
+   </div>
+  </div>
+  <div style="width:620px">
+   <div class="vshot b" style="width:620px;height:356px"><img src="img/podcast.webp"><span class="lbl">صورة ← فيديو</span></div>
+   <div class="note g b" style="margin-top:20px">🗣️ للعربي جرّب <b class="en">Happy One</b> و<b class="en">Muse</b>.. أفضل في اللغة العربية</div>
+  </div>
+ </div>
+</section>
+
+<!-- 24 genjutsu -->
+<section class="slide">
+ <div class="brandbar"><img src="img/logo_s.webp"><span>Video Generation</span><span class="sp"></span><span class="tag">٨ • Genjutsu</span></div>
+ <div class="row" style="gap:44px;align-items:center">
+  <div style="flex:1">
+   <h2 class="b"><span class="hl">Genjutsu</span>: ادخل جوه أي فيديو 🎭</h2>
+   <p class="sub b">نموذج في <span class="en">Higgsfield</span> بيشتغل بـ<span class="en">Seedance</span>.. بيدخّلك مكان شخصية، أو يغيّر حاجة جوه الفيديو (إيديت)</p>
+   <div class="grid" style="grid-template-columns:1fr 1fr;gap:18px">
+    <div class="card b"><h3>🎬 مكان البطل</h3><p>ارفع الفيديو كـ<span class="en">Motion Reference</span> + صورتك.. و<b>البس نفس لبس الشخصية</b> عشان يبقى منطقي</p></div>
+    <div class="card b"><h3>📢 دعاية من فيديو ترند</h3><p>غيّر الخلفية لصيدلية.. والكوباية عليها اللوجو.. والموبايل بيعرض الأكاديمية</p></div>
+   </div>
+  </div>
+  <div class="vshot b" style="width:640px;height:362px"><img src="img/genjutsu.webp"><span class="lbl">الفيديو الأصلي كمرجع</span></div>
+ </div>
+</section>
+
+<!-- 25 recreate -->
+<section class="slide">
+ <div class="brandbar"><img src="img/logo_s.webp"><span>Video Generation</span><span class="sp"></span><span class="tag">٨ • Recreate</span></div>
+ <h2 class="b"><span class="hl">Recreate</span> خطوة بخطوة 🔁</h2>
+ <div class="flow b" style="margin-top:20px">
+  <div class="st"><span class="ic">🏠</span>اختار فيديو من الصفحة الرئيسية</div><span class="ar">←</span>
+  <div class="st"><span class="ic">👀</span>افهم الفيديو كويس الأول</div><span class="ar">←</span>
+  <div class="st"><span class="ic">🔁</span>اضغط <span class="en">Recreate</span>.. يظهرلك البرومت والصور</div><span class="ar">←</span>
+  <div class="st hot"><span class="ic">🧑</span>امسح البطل وحط صورتك</div>
+ </div>
+ <div class="note w b" style="margin-top:36px">🎯 مهم: لازم تحط صورتك <b>في نفس مكان Image 1</b>.. عشان يحطك مكان الشخصية ويعمل نفس المشهد بكل حاجة وإنت جوّاه</div>
+ <div class="note g b" style="margin-top:20px">💡 كل فيديو عملناه على <span class="en">Flow</span> تقدر تعمله هنا بجودة أحسن.. عشان تجرّب الشغل الاحترافي</div>
+</section>
+
+<!-- 26 FPV -->
+<section class="slide">
+ <div class="brandbar"><img src="img/logo_s.webp"><span>Video Generation</span><span class="sp"></span><span class="tag">٩ • لقطة درون FPV</span></div>
+ <div class="row" style="gap:44px;align-items:center">
+  <div style="flex:1">
+   <h2 class="b"><span class="en hl">FPV Drone Shot</span> 🚁</h2>
+   <p class="sub b"><span class="en">First Person View</span>: منظور الشخص الأول.. حركة سريعة قريبة جداً من الأرض والحيطان.. إحساس <b>أدرينالين</b></p>
+   <div class="timeline b">
+    <div class="tk"><span class="dot"></span><b>Very Wide</b><span>من فوق<br>شوارع القاهرة</span></div>
+    <div class="tk"><span class="dot"></span><b>Dive</b><span>تنزل بين<br>الحواري والمباني</span></div>
+    <div class="tk"><span class="dot"></span><b>Stop</b><span>تقف على باب<br>الصيدلية</span></div>
+   </div>
+   <ul class="chk b" style="margin-top:26px">
+    <li>لقطة واحدة متصلة ١٥ ثانية (أقصى حاجة في <span class="en">Flow</span>)</li>
+    <li><span class="en">Text To Video</span>.. فاليافطة <b>بالإنجليزي</b> تحسّباً لأخطاء العربي</li>
+    <li>عايزها بالعربي؟ فرست ولاست فريم.. صورة قريبة بالعربي والنموذج هيلتزم</li>
+   </ul>
+  </div>
+  <div class="vshot b" style="width:300px;height:520px"><img src="img/droneflow.webp"><span class="lbl">البداية من فوق</span></div>
+ </div>
+</section>
+
+<!-- 27 FPV compare -->
+<section class="slide">
+ <div class="brandbar"><img src="img/logo_s.webp"><span>Video Generation</span><span class="sp"></span><span class="tag">٩ • المقارنة</span></div>
+ <div class="row" style="gap:40px;align-items:center">
+  <div style="flex:1">
+   <h2 class="b">نفس البرومت.. <span class="hl">٣ اختيارات</span></h2>
+   <div class="grid" style="grid-template-columns:repeat(3,1fr);gap:18px;margin-top:10px">
+    <div class="card bad b price"><span class="ic">💸</span><span class="coin">168</span><b class="en">Seedance 2.6</b><p>غالي جداً.. فغيّرته</p></div>
+    <div class="card good b price"><span class="ic">🏆</span><span class="coin">30</span><b class="en">Muse</b><p>مفيش كلمة عربي غلط ولا نقلة مفاجئة</p></div>
+    <div class="card b price"><span class="ic">🟢</span><span class="coin en" style="font-size:44px">Flow</span><b>١٥ ث • ٧٢٠</b><p>كلام عربي مش باين + نقلة مفاجئة</p></div>
+   </div>
+   <div class="note b" style="margin-top:24px">✅ قبل ما تولّد: اتأكد إن <span class="en">Dr. Ayman Elkady Pharmacy</span> مكتوب صح.. والأبعاد ٩:١٦<br>🖼️ عايز فرست ولاست فريم؟ <b>Muse مبيدعمهوش</b>.. اختار <span class="en">Kling</span> وظبّط الـ <span class="en">Frames</span></div>
+   <div style="margin-top:18px" class="b"><a class="skill sm" href="https://drive.google.com/file/d/1pEwcA563otkyqR2WFdqEpv6G3xVnc7ZJ/view" target="_blank" rel="noopener"><span class="si">🖼️</span><span><b class="en">First & Last Frame Video</b><small>سكيل الإطار الأول والأخير: مشاهد متصلة كأنها لقطة واحدة</small></span><span class="dl">⬇️ تحميل</span></a></div>
+  </div>
+  <div class="vshot b" style="width:310px;height:520px"><img src="img/dronemuse.webp"><span class="lbl g">Muse</span></div>
+ </div>
+</section>
+
+<!-- 28 winners live -->
+<section class="slide">
+ <div class="brandbar"><img src="img/logo_s.webp"><span>Video Generation</span><span class="sp"></span><span class="tag">١٠ • أسرار الفائزين</span></div>
+ <div class="row" style="gap:50px;align-items:center">
+  <div style="flex:1">
+   <h2 class="b">أسرار فائزي <span class="hl">لايف Higgsfield</span> 🏆</h2>
+   <p class="sub b">الناس اللي كسبت مسابقة <span class="en">Higgsfield</span> عملوا لايف شرحوا فيه الخطوات اللي مشيوا عليها عشان يعملوا الفيديو.. ولخّصتهولكم في فيديو <b>٩ دقايق</b></p>
+   <div class="note g b">🎬 اتفرج على فيديو الملخص في المحاضرة.. وطلّع منه الخطوات وطبّقها في التاسك</div>
+  </div>
+  <div class="bigq b">🏆</div>
+ </div>
+</section>
+
+<!-- 29 skills -->
+<section class="slide">
+ <div class="brandbar"><img src="img/logo_s.webp"><span>Video Generation</span><span class="sp"></span><span class="tag">🎁 السكيلز</span></div>
+ <h2 class="b">السكيلز اللي <span class="hl">استخدمناها</span> ⬇️</h2>
+ <p class="sub b">حمّل الملف.. وارفعه في <span class="en">Claude</span> من الإعدادات في جزء المهارات.. واعمله تاج وابدأ</p>
+ <div class="grid" style="grid-template-columns:1fr;gap:22px">
+  <div class="b"><a class="skill" href="https://drive.google.com/file/d/1GTu3tcG8ATKV1bYRpSQqlgKA5Htw68WH/view" target="_blank" rel="noopener"><span class="si">🎬</span><span><b class="en">Video Prompt Builder</b><small>سكيل بناء برومتات الفيديو: تحوّل القصة لمشاهد بأصول وبرومت صور وتحريك وصوت</small></span><span class="dl">⬇️ تحميل</span></a></div>
+  <div class="b"><a class="skill" href="https://drive.google.com/file/d/1pEwcA563otkyqR2WFdqEpv6G3xVnc7ZJ/view" target="_blank" rel="noopener"><span class="si">🖼️</span><span><b class="en">First & Last Frame Video</b><small>سكيل الإطار الأول والأخير: مشاهد متصلة كأنها لقطة واحدة</small></span><span class="dl">⬇️ تحميل</span></a></div>
+  <div class="b"><a class="skill" href="https://drive.google.com/file/d/1ASTdMF1PQajDzDL7_e0FchJ6Xv-gtdtI/view" target="_blank" rel="noopener"><span class="si">✍️</span><span><b class="en">Kashida Kinetic Reels</b><small>سكيل مونتاج الكشيدة: كابشن متحرك قدام الشخصية ووراها</small></span><span class="dl">⬇️ تحميل</span></a></div>
+ </div>
+</section>
+
+<!-- 30 quiz -->
+<section class="slide">
+ <div class="brandbar"><img src="img/logo_s.webp"><span>Video Generation</span><span class="sp"></span><span class="tag">اختبر نفسك</span></div>
+ <h2 class="b">اختبر <span class="hl">نفسك</span> 🧠</h2>
+ <div class="grid" style="grid-template-columns:1fr 1fr;gap:26px">
+  <div class="b"><div class="quiz" data-q><h3>فيديو فيه شخصيتين بيتكلموا.. أستخدم إيه في Flow؟</h3>
+   <button class="qopt" data-a="0">الإطارات (فرست ولاست فريم)</button>
+   <button class="qopt" data-a="1">المكونات (Ingredients)</button>
+   <button class="qopt" data-a="0">نص لفيديو من غير أصول</button></div>
+   <div class="qans">✅ المكونات.. لأنها بتستدعي الشخصية بصوتها</div></div>
+  <div class="b"><div class="quiz" data-q><h3>عشان العريس ميقعدش مكان العروسة.. أعمل إيه؟</h3>
+   <button class="qopt" data-a="0">أكتب في البرومت بس</button>
+   <button class="qopt" data-a="1">صورة توزيع الأماكن كأصل</button>
+   <button class="qopt" data-a="0">أعمل المشهد كله مرة واحدة</button></div>
+   <div class="qans">✅ صورة توزيع الأماكن وترفعها مع كل مشهد</div></div>
+  <div class="b"><div class="quiz" data-q><h3>في Recreate على Genjutsu.. أحط صورتي فين؟</h3>
+   <button class="qopt" data-a="1">في نفس مكان Image 1</button>
+   <button class="qopt" data-a="0">في آخر الصور</button>
+   <button class="qopt" data-a="0">مش لازم صورة</button></div>
+   <div class="qans">✅ مكان Image 1 عشان يحطك مكان البطل</div></div>
+  <div class="b"><div class="quiz" data-q><h3>عايز فرست ولاست فريم على Higgsfield؟</h3>
+   <button class="qopt" data-a="0">Muse</button>
+   <button class="qopt" data-a="1">Kling 4.5</button>
+   <button class="qopt" data-a="0">أي نموذج</button></div>
+   <div class="qans">✅ Kling 4.5 بيدعم الـ Frames</div></div>
+ </div>
+</section>
+
+<!-- 31 task -->
+<section class="slide">
+ <div class="brandbar"><img src="img/logo_s.webp"><span>Video Generation</span><span class="sp"></span><span class="tag">📌 التاسك</span></div>
+ <div class="row" style="gap:50px;align-items:center">
+  <div style="flex:1">
+   <h2 class="b">التاسك: <span class="hl">بسيطة خالص</span> 📌</h2>
+   <p class="sub b">اعمل فيديو بالذكاء الاصطناعي فيه <b>شخصيات بتتكلم</b>.. مشهدين تلاتة، متكترش على نفسك، وجرّب قدرتك الإبداعية في الإخراج</p>
+   <div class="grid" style="grid-template-columns:1fr 1fr;gap:20px">
+    <div class="card b"><span class="num">1</span><h3 style="margin-top:12px">ابني الأصول</h3><p>الشخصيات بأصواتها والمكان</p></div>
+    <div class="card b"><span class="num">2</span><h3 style="margin-top:12px">Close Up</h3><p>على الشخصية وهي بتتكلم</p></div>
+    <div class="card b"><span class="num">3</span><h3 style="margin-top:12px">مشهد من بعيد</h3><p>عشان يبان المكان</p></div>
+    <div class="card hot b"><span class="num">4</span><h3 style="margin-top:12px">نوّع في المشاهد</h3><p>وإيدك هتاخد على الصناعة 💜</p></div>
+   </div>
+  </div>
+  <div class="bigq b">🎬</div>
+ </div>
+</section>
+
+<!-- 32 end -->
+<section class="slide">
+ <div class="cover">
+  <div>
+   <h1 class="b">شكراً 💜</h1>
+   <p class="sub b" style="font-size:40px;margin-top:20px">مشهد مشهد.. وأصل أصل.. وهتلاقي نفسك مخرج</p>
+   <div class="author b"><div class="av">🎓</div><div><small>إعداد وتقديم</small><b>د. أيمن القاضي</b><small class="en">Dr. Ayman Elkady – Ai Smart Academy</small></div></div>
+  </div>
+  <img class="logo" src="img/logo.webp" alt="Ai Smart Academy">
+ </div>
+</section>
+
+</div>
+<div id="ui"><button id="nx">التالي ←</button><span id="count"></span><button id="pv">→ السابق</button><button id="fs">⛶</button></div>
+
+<script src="app.js"></script>
+</body>
+</html>
